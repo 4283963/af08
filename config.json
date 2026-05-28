@@ -1,0 +1,52 @@
+{
+  "lockers": [
+    {
+      "id": 1,
+      "name": "小箱-01",
+      "size": "small",
+      "lockGpioPin": 17,
+      "irSensorPin": 27,
+      "irSensorFrequency": 1000,
+      "normalVoltage": 100,
+      "boostVoltage": 120,
+      "isStubborn": false,
+      "stubbornThreshold": 3
+    },
+    {
+      "id": 2,
+      "name": "小箱-02",
+      "size": "small",
+      "lockGpioPin": 22,
+      "irSensorPin": 23,
+      "irSensorFrequency": 1000,
+      "normalVoltage": 100,
+      "boostVoltage": 120,
+      "isStubborn": false,
+      "stubbornThreshold": 3
+    },
+    {
+      "id": 3,
+      "name": "中箱-01",
+      "size": "medium",
+      "lockGpioPin": 24,
+      "irSensorPin": 25,
+      "irSensorFrequency": 800,
+      "normalVoltage": 100,
+      "boostVoltage": 120,
+      "isStubborn": false,
+      "stubbornThreshold": 3
+    },
+    {
+      "id": 4,
+      "name": "大箱-01",
+      "size": "large",
+      "lockGpioPin": 5,
+      "irSensorPin": 6,
+      "irSensorFrequency": 500,
+      "normalVoltage": 100,
+      "boostVoltage": 120,
+      "isStubborn": false,
+      "stubbornThreshold": 3
+    }
+  ]
+}
